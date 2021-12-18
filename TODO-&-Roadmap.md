@@ -8,7 +8,7 @@
     - [x] integers
     - [ ] floats
   - [x] property access
-    - [ ] nested property access
+    - [x] nested property access
   - [x] Here docs - for figlet ASCII art
   - [ ] array indexing
   - [ ] dicts/structs for data
