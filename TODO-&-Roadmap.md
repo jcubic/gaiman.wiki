@@ -5,11 +5,11 @@
     - [x] regexes
     - [ ] arrays
     - [x] booleans
-    - [ ] integers
+    - [x] integers
     - [ ] floats
   - [x] property access
     - [ ] nested property access
-  - [ ] Here docs - for figlet ASCII art
+  - [x] Here docs - for figlet ASCII art
   - [ ] array indexing
   - [ ] dicts/structs for data
   - [x] `if/else` statements
@@ -37,16 +37,17 @@
       - [ ] String methods `split`/`replace`
       - [ ] `ord`/`chr`
   - [x] Commands (restricted names)
-    - [ ] command with predicates for advanced usage e.g. `echo<anim, ...>`
     - [x] `ask` - set prompt
     - [x] `echo` - print message
       - [ ] explicit `"\n"`
+    - [ ] `clear` - clear termial
     - [x] `get` - send HTTP GET request
     - [x] `post` - send HTTP POST request
     - [x] `let` - save expression or command into variable
     - [ ] `exists` ... `in` - check if item is in array
     - [ ] `parse` - parse string to number, boolean or regex
-    - [x] `sleep` - pause the terminal using setimeout
+    - [x] `sleep` - pause the terminal using setTimeout
+      - [ ] `sleep*` - keep cursor visible
     - [ ] `split` - to create array with string or regex separator
     - [ ] `join` - return string from array
     - [ ] `push` - item into array
@@ -78,6 +79,10 @@
 - [x] Async Adapters for Web
 - [ ] Async Adapters for Terminal
 - [x] XML like syntax for colors `<bold><red>hello</red></bold>` (added xml formatting)
+- [ ] STD
+  - [ ] Date object
+  - [ ] URL parser
+  - [ ] Modules from URL
 - [ ] Hooks to embed JS code
 
 ```ruby
