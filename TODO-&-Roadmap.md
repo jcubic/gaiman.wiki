@@ -83,6 +83,8 @@
   - [ ] Date object
   - [ ] URL parser
   - [ ] Modules from URL
+  - [ ] Parse string to int
+  - [ ] isNaN
 - [ ] Hooks to embed JS code
 
 ```ruby
