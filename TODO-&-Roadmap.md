@@ -21,7 +21,7 @@
       - [ ] access nested properties
       - [ ] set location and redirect
   - [ ] loops
-    - [ ] `for`..`in`
+    - [x] `for`..`in`
     - [ ] `do`..`while`
     - [ ] `while`
   - [ ] `do`..`end` blocks
@@ -52,7 +52,7 @@
     - [ ] `join` - return string from array
     - [ ] `push` - item into array
     - [ ] `pop` - remote item from
-    - [ ] Optional parenthesis for `echo* (get "https://jcubic.pl"), 100`
+    - [x] Optional parenthesis for `echo* (get "https://jcubic.pl"), 100`
     - [ ] style commands (some ingored in Node)
       - [ ] color
       - [ ] background
