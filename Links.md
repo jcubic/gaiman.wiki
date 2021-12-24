@@ -7,3 +7,5 @@
 * [gaiman VS storyboarder](https://www.libhunt.com/compare-gaiman-vs-storyboarder)
 * [gaiman VS aulang](https://www.libhunt.com/compare-gaiman-vs-aulang)
 * [gaiman VS calypso](https://www.libhunt.com/compare-gaiman-vs-calypso)
+* [gaiman VS yasl](https://www.libhunt.com/compare-gaiman-vs-yasl)
+* [gaiman VS delta](https://www.libhunt.com/compare-gaiman-vs-delta-lang--delta)
