@@ -34,19 +34,19 @@
     - [x] Functions return functions
     - [ ] Implementation of `map`/`reduce`/`filter` using gaiman
     - [ ] standard library
-      - [ ] Array methods `join`/`push`/`pop` (maybe allow all JS methods)
-      - [ ] String methods `split`/`replace`
+      - [x] Array methods `join`/`push`/`pop` (maybe allow all JS methods)
+      - [x] String methods `split`/`replace`
       - [ ] `ord`/`chr`
   - [x] Commands (restricted names)
     - [x] `ask` - set prompt
     - [x] `echo` - print message
-      - [ ] explicit `"\n"`
-    - [ ] `clear` - clear termial
+      - [x] explicit `"\n"` (user can change using config)
+    - [ ] `clear` - clear terminal
     - [x] `get` - send HTTP GET request
     - [x] `post` - send HTTP POST request
     - [x] `let` - save expression or command into variable
     - [ ] `exists` ... `in` - check if item is in array
-    - [ ] `parse` - parse string to number, boolean or regex
+    - [x] `parse` - parse string to number, boolean or regex
     - [x] `sleep` - pause the terminal using setTimeout
       - [ ] `sleep*` - keep cursor visible
     - [ ] `split` - to create array with string or regex separator
