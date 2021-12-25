@@ -81,7 +81,9 @@ if name == "foo" then
   echo "this is FOO"
 end
 ```
-## for loop
+## Loops
+
+### for loop
 
 Over array:
 ```ruby
