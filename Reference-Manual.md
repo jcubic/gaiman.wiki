@@ -30,6 +30,7 @@ end
 
 ```ruby
 let x = 10
+let y = "hello, world"
 ```
 
 ## Arrays
@@ -41,8 +42,45 @@ let x = [1,2,3,4]
 let x = {"foo" => "Hello", "bar" => "world"}
 ```
 
-## if statments
+## Strings
+Strings are multi line and allow for variable interpolation. Strings only support double quotes.
 
+```ruby
+let name = "John"
+echo "Hello $name"
+```
+
+## Regular expressions
+
+```ruby
+let x = /foo|bar/g
+```
+
+## if statements
+Parentheses around conditional are optional:
+
+```ruby
+let name = ask "? "
+if name == "foo" then
+  echo "this is FOO"
+end
+```
+
+
+```ruby
+let name = ask "? "
+if name == "foo" then
+   echo "is foo"
+else if name == bar then
+   echo "is bar"
+else
+   echo "is something else"
+end
+
+if name == "foo" then
+  echo "this is FOO"
+end
+```
 ## for loop
 
 Over array:
@@ -68,11 +106,21 @@ end
 
 
 ## while loop
+Parentheses around conditional are optional:
 ```ruby
 while true do
   let cmd = ask ">>> "
   echo cmd
 end
+```
+If you don't put async command like `ask` inside `while true` loop, you may create infinite loop.
+But if something like this happen the application will detect that and stop the program.
+
+You can use `config` command to change the guard infinite loop.
+To turn of the infinite loop protection use:
+
+```ruby
+config {"loop_threshold" => infinity, "loop_timeout" => infinity}
 ```
 
 ## regex match
