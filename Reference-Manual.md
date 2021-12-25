@@ -45,7 +45,35 @@ let x = {"foo" => "Hello", "bar" => "world"}
 
 ## for loop
 
+Over array:
+```ruby
+for i in [1, 2, 3, 4] do
+   echo i
+end
+```
+
+Over key, value pair (array with index or dictionary)
+
+```ruby
+let array = ["hello", "world"]
+for key, value in array do
+   echo "$key => $value"
+end
+
+let dict = {"foo" => "hello", "bar" => "world"}
+for key, value in dict do
+   echo "$key => $value"
+end
+```
+
+
 ## while loop
+```ruby
+while true do
+  let cmd = ask ">>> "
+  echo cmd
+end
+```
 
 ## regex match
 
