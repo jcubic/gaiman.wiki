@@ -30,8 +30,8 @@
   - [x] Functions
     - [x] Functions `return` keyword
     - [ ] `*args` -> rest and spread
-    - [ ] Functions return functions
-    - [ ] Lambda
+    - [x] Lambda
+    - [x] Functions return functions
     - [ ] Implementation of `map`/`reduce`/`filter` using gaiman
     - [ ] standard library
       - [ ] Array methods `join`/`push`/`pop` (maybe allow all JS methods)
