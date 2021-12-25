@@ -37,6 +37,16 @@ let y = "hello, world"
 ```ruby
 let x = [1,2,3,4]
 ```
+
+```ruby
+let x = [1,2,3,4]
+
+while x.length do
+    echo x.pop()
+end
+```
+
+
 ## Dictionaries
 ```ruby
 let x = {"foo" => "Hello", "bar" => "world"}
