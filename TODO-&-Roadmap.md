@@ -66,7 +66,7 @@
       - [x] echo*
       - [x] ask*
   - [x] Not operator inside if statements
-  - [ ] Expressions
+  - [x] Expressions
     - [x] regex match `~=`
     - [x] `$1` variables
     - [x] comparators `==`/`<=`/`>=`/`<`/`>`
