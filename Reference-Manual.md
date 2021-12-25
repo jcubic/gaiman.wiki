@@ -107,7 +107,7 @@ end
 ```
 
 
-## while loop
+### while loop
 Parentheses around conditional are optional:
 ```ruby
 while true do
