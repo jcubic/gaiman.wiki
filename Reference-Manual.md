@@ -57,6 +57,7 @@ let x = /foo|bar/g
 ```
 
 ## if statements
+
 Parentheses around conditional are optional:
 
 ```ruby
@@ -65,7 +66,6 @@ if name == "foo" then
   echo "this is FOO"
 end
 ```
-
 
 ```ruby
 let name = ask "? "
