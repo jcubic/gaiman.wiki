@@ -3,15 +3,16 @@
   - [x] variables
     - [x] strings
     - [x] regexes
-    - [ ] arrays
+    - [x] arrays
+    - [x] dictionaries
     - [x] booleans
     - [x] integers
     - [ ] floats
   - [x] property access
     - [x] nested property access
   - [x] Here docs - for figlet ASCII art
-  - [ ] array indexing
-  - [ ] dicts/structs for data
+  - [x] array indexing
+  - [x] dicts/structs for data
   - [x] `if/else` statements
   - [ ] globals
     - [x] cookie
@@ -23,7 +24,7 @@
   - [ ] loops
     - [x] `for`..`in`
     - [ ] `do`..`while`
-    - [ ] `while`
+    - [x] `while`
   - [ ] `do`..`end` blocks
   - [x] comments with `#`
   - [x] Functions
@@ -70,7 +71,7 @@
     - [x] `$1` variables
     - [x] comparators `==`/`<=`/`>=`/`<`/`>`
     - [x] parentheses for grouping
-    - [ ] `-=`, `+=`, `/=`, `*=` operators ????
+    - [x] `-=`, `+=`, `/=`, `*=` operators
     - [x] `-`, `+`, `/`, `*` and `%` operators
 - [x] compiler functions to JavaScript code [escodegen](https://github.com/estools/escodegen).
 - [x] Compile everything to JavaScript
