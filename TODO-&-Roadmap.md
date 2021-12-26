@@ -18,12 +18,11 @@
     - [x] cookie
       - [x] set cookie
     - [ ] argv (process.argv) or null
-    - [ ] location or null
-      - [ ] access nested properties
-      - [ ] set location and redirect
+    - [x] location or null
+      - [x] access nested properties
+      - [x] set location and redirect
   - [ ] loops
     - [x] `for`..`in`
-    - [ ] `do`..`while`
     - [x] `while`
   - [ ] `do`..`end` blocks
   - [x] comments with `#`
