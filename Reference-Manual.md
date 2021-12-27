@@ -21,7 +21,13 @@
 ## Functions
 
 ```ruby
+# named function
 def square(x)
+   return x * x
+end
+
+# anonymous function expression
+let square = lambda(x)
    return x * x
 end
 ```
