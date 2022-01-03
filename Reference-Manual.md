@@ -1,21 +1,21 @@
 # Gaiman Programming Language Reference Manual
 
 ## Commands
-* echo - print argument on a terminal
-* ask - print prefix and get input from the user
-* get - send GET HTTP request and return JSON, HTML, XML or Text depending on content-type of the response
-* post - send POST HTTP request similar to `get`
-* config - configure the terminal
-* prompt - change the prompt (prefix that can be changed by using backspace)
-* input - enter text into a command like if user type it
-* sleep - pause the interpreter with given milliseconds
+* `echo` - print argument on a terminal
+* `ask` - print prefix and get input from the user
+* `get` - send GET HTTP request and return JSON, HTML, XML or Text depending on content-type of the response
+* `post` - send POST HTTP request similar to `get`
+* `config` - configure the terminal
+* `prompt` - change the prompt (prefix that can be changed by using backspace)
+* `input` - enter text into a command like if user type it
+* `sleep` - pause the interpreter with given milliseconds
 
 ### Extra Commands
-* sleep* - pause the interpreter but don't hide the cursor
-* input* - type into the command line with animation
-* ask* - get input from a user, the prefix is printed with typing animation
-* echo* - prints anything on terminal with typing animation
-* prompt* - change the prompt with typing animation
+* `sleep*` - pause the interpreter but don't hide the cursor
+* `input*` - type into the command line with animation
+* `ask*` - get input from a user, the prefix is printed with typing animation
+* `echo*` - prints anything on the terminal with typing animation
+* `prompt*` - change the prompt with typing animation
 
 ## Functions
 
