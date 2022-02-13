@@ -41,6 +41,7 @@
     - [x] `echo` - print message
       - [x] explicit `"\n"` (user can change using config)
     - [ ] `clear` - clear terminal
+    - [ ] `mask` - mask the input for secrets
     - [x] `get` - send HTTP GET request
     - [x] `post` - send HTTP POST request
     - [x] `let` - save expression or command into variable
@@ -64,8 +65,6 @@
       - [x] input*
       - [x] echo*
       - [x] ask*
-    - [ ] mask
-    - [ ] clear
   - [x] Not operator inside if statements
   - [x] Expressions
     - [x] regex match `~=`
