@@ -64,6 +64,8 @@
       - [x] input*
       - [x] echo*
       - [x] ask*
+    - [ ] mask
+    - [ ] clear
   - [x] Not operator inside if statements
   - [x] Expressions
     - [x] regex match `~=`
