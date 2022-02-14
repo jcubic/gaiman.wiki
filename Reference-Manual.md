@@ -122,7 +122,7 @@ Over key, value pair (array with index or dictionary)
 ```ruby
 let array = ["hello", "world"]
 for key, value in array do
-   echo "$key => $value"
+   echo "$index => $value"
 end
 
 let dict = {"foo" => "hello", "bar" => "world"}
