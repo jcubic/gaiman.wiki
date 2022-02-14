@@ -64,6 +64,16 @@ Strings are multi line and allow for variable interpolation. Strings only suppor
 let name = "John"
 echo "Hello $name"
 ```
+## here docs
+
+```ruby
+let x = <<<MSG
+Hello
+this
+is
+string
+MSG
+```
 
 ## Regular expressions
 
