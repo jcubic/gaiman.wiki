@@ -1,4 +1,5 @@
 ### LibHunt
+For SEO purpose.
 * [gaiman](https://www.libhunt.com/r/gaiman)
 * [gaiman VS CSLY](https://www.libhunt.com/compare-gaiman-vs-csly)
 * [gaiman VS processing](https://www.libhunt.com/compare-gaiman-vs-processing)
