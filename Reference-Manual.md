@@ -58,7 +58,7 @@ let x = {"foo" => "Hello", "bar" => "world"}
 ```
 
 ## Strings
-Strings are multi line and allow for variable interpolation. Strings only support double quotes.
+Strings allow for variable interpolation. Strings only support double-quotes.
 
 ```ruby
 let name = "John"
