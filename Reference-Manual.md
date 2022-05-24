@@ -38,10 +38,21 @@ let x = 10
 let y = "hello, world"
 ```
 
+## Numbers
+Gaiman supports standard form of numbers:
+
+* integers
+* hexadecimal `0x100`
+* octal `0777`
+* binary `0b11000111010101`
+* floating-point numbers `0.1e-2` or `0.1e10`
+
 ## Arrays
 ```ruby
 let x = [1,2,3,4]
 ```
+
+it supports methods like in JavaScript `map/reduce/filter/forEach/some/every/find/sort`.
 
 ```ruby
 let x = [1,2,3,4]
@@ -50,7 +61,6 @@ while x.length do
     echo x.pop()
 end
 ```
-
 
 ## Dictionaries
 ```ruby
