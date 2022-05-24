@@ -74,6 +74,8 @@ Strings allow for variable interpolation. Strings only support double-quotes.
 let name = "John"
 echo "Hello $name"
 ```
+string methods have methods like in JavaScript e.g. `replace/search/toLowerCase/toUpperCase`
+
 ## here docs
 
 ```ruby
