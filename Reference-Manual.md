@@ -45,6 +45,21 @@ let square = lambda(x)
 end
 ```
 
+Functions supports splat operator:
+
+```ruby
+def sum(*args)
+   let result = 0
+   for i in args do
+       result += i
+   end
+   return result
+end
+
+echo sum(1,2,3,4,5)
+echo sum(*[1,2,3,4])
+```
+
 ## Variables
 
 ```ruby
