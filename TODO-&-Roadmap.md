@@ -31,7 +31,7 @@
     - [ ] `*args` -> rest and spread
     - [x] Lambda
     - [x] Functions return functions
-    - [ ] Implementation of `map`/`reduce`/`filter` using gaiman
+    - [x] Implementation of `map`/`reduce`/`filter` using gaiman
     - [ ] standard library
       - [x] Array methods `join`/`push`/`pop` (maybe allow all JS methods)
       - [x] String methods `split`/`replace`
