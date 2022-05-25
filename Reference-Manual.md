@@ -17,6 +17,20 @@
 * `echo*` - prints anything on the terminal with typing animation
 * `prompt*` - change the prompt with typing animation
 
+## Operator precedence
+
+| Operator  | Description                              |
+|-----------|------------------------------------------|
+| []        | array and object access                  |
+| ()        | parentheses grouping                     |
+| * / %     | Multiplication, division, modulo         |
+| + -       | Addition (or concatenation), subtraction |
+| < > <= >= | boolean compare                          |
+| == !=     | equal, not equal                         |
+| and       | Boolean and                              |
+| or        | Boolean or                               |
+| not       | Boolean not                              |
+
 ## Functions
 
 ```ruby
