@@ -40,7 +40,7 @@
     - [x] `ask` - set prompt
     - [x] `echo` - print message
       - [x] explicit `"\n"` (user can change using config)
-    - [ ] `clear` - clear terminal
+    - [z] `clear` - clear terminal
     - [ ] `mask` - mask the input for secrets
     - [x] `get` - send HTTP GET request
     - [x] `post` - send HTTP POST request
@@ -48,7 +48,7 @@
     - [ ] `exists` ... `in` - check if item is in array
     - [x] `parse` - parse string to number, boolean or regex
     - [x] `sleep` - pause the terminal using setTimeout
-      - [ ] `sleep*` - keep cursor visible
+      - [x] `sleep*` - keep prompt visible
     - [ ] `split` - to create array with string or regex separator
     - [ ] `join` - return string from array
     - [ ] `push` - item into array
