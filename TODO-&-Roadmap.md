@@ -7,7 +7,7 @@
     - [x] dictionaries
     - [x] booleans
     - [x] integers
-    - [ ] floats
+    - [x] floats
   - [x] property access
     - [x] nested property access
   - [x] Here docs - for figlet ASCII art
@@ -21,7 +21,7 @@
     - [x] location or null
       - [x] access nested properties
       - [x] set location and redirect
-  - [ ] loops
+  - [x] loops
     - [x] `for`..`in`
     - [x] `while`
   - [ ] `do`..`end` blocks
