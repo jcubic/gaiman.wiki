@@ -32,10 +32,6 @@
     - [x] Lambda
     - [x] Functions return functions
     - [x] Implementation of `map`/`reduce`/`filter` using gaiman
-    - [ ] standard library
-      - [x] Array methods `join`/`push`/`pop` (maybe allow all JS methods)
-      - [x] String methods `split`/`replace`
-      - [ ] `ord`/`chr`
   - [x] Commands (restricted names)
     - [x] `ask` - set prompt
     - [x] `echo` - print message
@@ -86,6 +82,9 @@
   - [ ] Modules from URL
   - [ ] Parse string to int
   - [ ] isNaN
+  - [x] Array methods `join`/`push`/`pop` (maybe allow all JS methods)
+  - [x] String methods `split`/`replace`
+  - [x] `ord`/`chr`
 - [ ] Hooks to embed JS code
 
 ```ruby
