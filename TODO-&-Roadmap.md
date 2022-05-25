@@ -41,18 +41,18 @@
     - [x] `echo` - print message
       - [x] explicit `"\n"` (user can change using config)
     - [x] `clear` - clear terminal
-    - [ ] `mask` - mask the input for secrets
+    - [x] `mask` - mask the input for secrets
     - [x] `get` - send HTTP GET request
     - [x] `post` - send HTTP POST request
     - [x] `let` - save expression or command into variable
-    - [ ] `exists` ... `in` - check if item is in array
+    - [x] ~~`exists` ... `in` - check if item is in array~~ there is `[].includes`.
     - [x] `parse` - parse string to number, boolean or regex
     - [x] `sleep` - pause the terminal using setTimeout
       - [x] `sleep*` - keep prompt visible
-    - [ ] `split` - to create array with string or regex separator
-    - [ ] `join` - return string from array
-    - [ ] `push` - item into array
-    - [ ] `pop` - remote item from
+    - [x] ~~`split` - to create array with string or regex separator~~ string method exists
+    - [x] ~~`join` - return string from array~~ array method exists
+    - [x] ~~`push` - item into array~~ array method exists
+    - [x] ~~`pop` - remote item from~~ array method exists
     - [x] Optional parenthesis for `echo* (get "https://jcubic.pl"), 100`
     - [ ] style commands (some ingored in Node)
       - [ ] color
