@@ -176,6 +176,18 @@ To turn of the infinite loop protection use:
 config {"loop_threshold" => infinity, "loop_timeout" => infinity}
 ```
 
+You can also turn off echo newline at the end of the text, and make it explicit:
+
+```ruby
+config {"newline" => false}
+echo "this"
+echo " is"
+echo " the"
+echo " text\n"
+```
+
+This will print `"this is the text"` in a single line.
+
 ## regex match
 
 ```ruby
