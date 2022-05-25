@@ -24,7 +24,7 @@
   - [x] loops
     - [x] `for`..`in`
     - [x] `while`
-  - [ ] `do`..`end` blocks
+  - [x] `do`..`end` blocks
   - [x] comments with `#`
   - [x] Functions
     - [x] Functions `return` keyword
