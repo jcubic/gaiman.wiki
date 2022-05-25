@@ -17,6 +17,16 @@
 * `echo*` - prints anything on the terminal with typing animation
 * `prompt*` - change the prompt with typing animation
 
+## Standard library (very small to be extended)
+
+* `ord` - return codepoint of a single-character string (need to be one Unicode codepoint),
+* `chr` - return character from codepoint,
+* `range` - like in python return array of numbers,
+* `cookie` - object with key value pairs of cookies saved by the server,
+* `location` - JavaScript location object,
+* `JSON` - JavaScript JSON object with `parse` and `stringify` methods,
+* `console` - JavaScript console object.
+
 ## Operator precedence
 
 | Operator  | Description                              |
