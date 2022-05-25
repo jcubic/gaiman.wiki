@@ -40,7 +40,7 @@
     - [x] `ask` - set prompt
     - [x] `echo` - print message
       - [x] explicit `"\n"` (user can change using config)
-    - [z] `clear` - clear terminal
+    - [x] `clear` - clear terminal
     - [ ] `mask` - mask the input for secrets
     - [x] `get` - send HTTP GET request
     - [x] `post` - send HTTP POST request
