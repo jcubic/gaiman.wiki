@@ -9,6 +9,8 @@
 * `prompt` - change the prompt (prefix that can be changed by using backspace)
 * `input` - enter text into a command like if user type it
 * `sleep` - pause the interpreter with given milliseconds
+* `clear` - clear the terminal
+* `mask` - mask the input so you can enter for instance a password (it set or return current mask depending if you use argument or not)
 
 ### Extra Commands
 * `sleep*` - pause the interpreter but don't hide the cursor
