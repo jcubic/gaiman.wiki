@@ -1,6 +1,17 @@
 # Gaiman Programming Language Reference Manual
 
 ## Commands
+Commands are like functions without parentheses, they do most important interactions with the terminal:
+
+example:
+
+```ruby
+echo "hello"
+echo * "hello, world!", 100
+```
+
+### Normal commands
+
 * `echo` - print argument on a terminal
 * `ask` - print prefix and get input from the user
 * `get` - send GET HTTP request and return JSON, HTML, XML or Text depending on content-type of the response
@@ -13,6 +24,9 @@
 * `mask` - mask the input so you can enter for instance a password (it set or return current mask depending if you use argument or not)
 
 ### Extra Commands
+
+with asterisk that work little bit different than normal version:
+
 * `sleep*` - pause the interpreter but don't hide the cursor
 * `input*` - type into the command line with animation
 * `ask*` - get input from a user, the prefix is printed with typing animation
