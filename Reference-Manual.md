@@ -1,13 +1,13 @@
 # Gaiman Programming Language Reference Manual
 
 ## Commands
-Commands are like functions without parentheses, they do most important interactions with the terminal:
+Commands are like functions without parentheses, they do the most important interactions with the terminal:
 
 example:
 
 ```ruby
 echo "hello"
-echo * "hello, world!", 100
+echo* "hello, world!", 100
 ```
 
 ### Normal commands
