@@ -58,7 +58,8 @@ end
 * `cookie` - object with key value pairs of cookies saved by the server,
 * `location` - JavaScript location object,
 * `JSON` - JavaScript JSON object with `parse` and `stringify` methods,
-* `console` - JavaScript console object.
+* `console` - JavaScript console object,
+* `shuffle` - randomize an array.
 
 ## Operator precedence
 
