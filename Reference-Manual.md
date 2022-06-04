@@ -25,13 +25,30 @@ echo* "hello, world!", 100
 
 ### Extra Commands
 
-with asterisk that work little bit different than normal version:
+with an asterisk that works a little bit different than the normal version:
 
 * `sleep*` - pause the interpreter but don't hide the cursor
 * `input*` - type into the command line with animation
 * `ask*` - get input from a user, the prefix is printed with typing animation
 * `echo*` - prints anything on the terminal with typing animation
 * `prompt*` - change the prompt with typing animation
+
+### ask command
+ask command works a little bit different since it has a validator as the last argument.
+The validator is a function that should return true or false. If the function returns false,
+the command will ask the user again. You can print an error when the validator fails.
+
+example:
+
+```ruby
+let name = ask "name ", lambda(name)
+  let valid = name != ""
+  if not valid then
+    echo "<red>You need to specify the name</red>"
+  end
+  return valid
+end
+```
 
 ## Standard library (very small to be extended)
 
