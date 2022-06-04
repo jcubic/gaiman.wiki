@@ -55,7 +55,7 @@ end
 * `ord` - return codepoint of a single-character string (need to be one Unicode codepoint),
 * `chr` - return character from codepoint,
 * `range` - like in python return array of numbers,
-* `cookie` - object with key value pairs of cookies saved by the server,
+* `cookie` - special object with key value pairs of cookies saved by the server, if you set properties of this object they are saved as cookies,
 * `location` - JavaScript location object,
 * `JSON` - JavaScript JSON object with `parse` and `stringify` methods,
 * `console` - JavaScript console object,
