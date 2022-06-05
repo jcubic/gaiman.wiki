@@ -60,7 +60,9 @@ end
 * `JSON` - JavaScript JSON object with `parse` and `stringify` methods,
 * `console` - JavaScript console object,
 * `shuffle` - randomize an array.
+
 Math functions:
+
 * `abs`
 * `acos`
 * `acosh`
