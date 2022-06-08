@@ -28,7 +28,7 @@ echo* "hello, world!", 100
 
 with an asterisk that works a little bit different than the normal version:
 
-* `sleep*` - pause the interpreter but don't hide the cursor
+* `sleep*` - pause the interpreter but don't hide the ~~cursor~~ prompt
 * `input*` - type into the command line with animation
 * `ask*` - get input from a user, the prefix is printed with typing animation
 * `echo*` - prints anything on the terminal with typing animation
