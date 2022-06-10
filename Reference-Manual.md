@@ -22,7 +22,7 @@ echo* "hello, world!", 100
 * `sleep` - pause the interpreter with given milliseconds
 * `clear` - clear the terminal
 * `mask` - mask the input so you can enter for instance a password (it set or return current mask depending if you use argument or not)
-* `import` - imports JavaScript variable into Gaiman namespace (e.g. `import firebase` will import firebase) or UMD module (e.g. `import name from "import i18n from "https://cdn.jsdelivr.net/npm/..."`)
+* `import` - imports JavaScript variable into Gaiman namespace (e.g. `import firebase` will import firebase) or UMD module (e.g. `import name from "import i18n from "https://cdn.jsdelivr.net/npm/..."`) or import the module (e.g. `import "https://cdn.jsdelivr.net/npm/..."`).
 
 ### Extra Commands
 
