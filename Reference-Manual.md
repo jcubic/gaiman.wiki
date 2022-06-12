@@ -54,17 +54,17 @@ end
 
 ## Standard library (very small to be extended)
 
-* `ord` - return codepoint of a single-character string (need to be one Unicode codepoint),
-* `chr` - return character from codepoint,
-* `range` - like in python return array of numbers,
-* `cookie` - special object with key-value pairs of cookies saved by the server, if you set properties of this object they are saved as cookies,
-* `location` - JavaScript location object,
+* `ord()` - return codepoint of a single-character string (need to be one Unicode codepoint),
+* `chr()` - return character from codepoint,
+* `range()` - like in python return array of numbers,
+* `cookie()` - special object with key-value pairs of cookies saved by the server, if you set properties of this object they are saved as cookies,
+* `location - JavaScript location object,
 * `JSON` - JavaScript JSON object with `parse` and `stringify` methods,
 * `console` - JavaScript console object,
-* `shuffle` - randomize an array,
-* `sprintf` - format strings like in C,
-* `cols` - returns a number of columns (characters per line),
-* `rows` - returns a number of terminal rows.
+* `shuffle()` - randomize an array,
+* `sprintf()` - format strings like in C,
+* `cols()` - returns a number of columns (characters per line),
+* `rows()` - returns a number of terminal rows.
 
 Math functions:
 
