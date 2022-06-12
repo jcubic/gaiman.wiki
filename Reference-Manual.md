@@ -121,13 +121,14 @@ Math functions and constants:
 |-----------|------------------------------------------|
 | []        | array and object access                  |
 | ()        | parentheses grouping                     |
-| * / %     | Multiplication, division, modulo         |
-| + -       | Addition (or concatenation), subtraction |
+| =~        | regex match                              |
+| * / %     | multiplication, division, modulo         |
+| + -       | addition (or concatenation), subtraction |
 | < > <= >= | boolean compare                          |
 | == !=     | equal, not equal                         |
+| not       | Boolean not                              |
 | and       | Boolean and                              |
 | or        | Boolean or                               |
-| not       | Boolean not                              |
 
 ## Functions
 
@@ -246,7 +247,7 @@ end
 let x = /foo|bar/g
 ```
 
-## regex match
+## Regex match
 
 ```ruby
 let cmd = ask "? "
@@ -281,7 +282,6 @@ for key, value in dict do
    echo "$key => $value"
 end
 ```
-
 
 ### while loop
 Parentheses around conditional are optional:
