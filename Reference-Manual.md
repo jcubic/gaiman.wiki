@@ -214,12 +214,6 @@ string
 MSG
 ```
 
-## Regular expressions
-
-```ruby
-let x = /foo|bar/g
-```
-
 ## if statements
 
 Parentheses around conditional are optional:
@@ -245,6 +239,24 @@ if name == "foo" then
   echo "this is FOO"
 end
 ```
+
+## Regular expressions
+
+```ruby
+let x = /foo|bar/g
+```
+
+## regex match
+
+```ruby
+let cmd = ask "? "
+if cmd =~ /echo (.+)/ then
+    echo $1
+end
+```
+Each group in regex has $<numer> variable defined.
+
+
 ## Loops
 
 ### for loop
@@ -279,8 +291,8 @@ while true do
   echo cmd
 end
 ```
-If you don't put async command like `ask` inside `while true` loop, you may create infinite loop.
-But if something like this happen the application will detect that and stop the program.
+If you don't put an async command like `ask` inside `while true` loop, you may create an infinite loop.
+But if something like this happens the application will detect that and stop the program.
 
 You can use `config` command to change the guard infinite loop.
 To turn of the infinite loop protection use:
@@ -289,7 +301,7 @@ To turn of the infinite loop protection use:
 config {"loop_threshold" => infinity, "loop_timeout" => infinity}
 ```
 
-You can also turn off echo newline at the end of the text, and make it explicit:
+You can also turn off the echo newline at the end of the text, and make it explicit:
 
 ```ruby
 config {"newline" => false}
@@ -301,19 +313,9 @@ echo " text\n"
 
 This will print `"this is the text"` in a single line.
 
-## regex match
-
-```ruby
-let cmd = ask "? "
-if cmd =~ /echo (.+)/ then
-    echo $1
-end
-```
-Each group in regex has $<numer> variable defined.
-
 ## do blocks
 
-normal do block that only encapsulate the variables:
+normal do block that only encapsulates the variables:
 
 ```ruby
 do
