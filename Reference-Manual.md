@@ -62,7 +62,9 @@ end
 * `JSON` - JavaScript JSON object with `parse` and `stringify` methods,
 * `console` - JavaScript console object,
 * `shuffle` - randomize an array,
-* `sprintf` - format strings like in C.
+* `sprintf` - format strings like in C,
+* `cols` - returns a number of columns (characters per line),
+* `rows` - returns a number of terminal rows.
 
 Math functions:
 
