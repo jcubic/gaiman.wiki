@@ -66,7 +66,8 @@ end
 * `cols()` - returns a number of columns (characters per line),
 * `rows()` - returns a number of terminal rows,
 * `to_base64()` - encodes string to base64,
-* `from_base64()` - decodes base64 encoded string. 
+* `from_base64()` - decodes base64 encoded string,
+* `delay()` - pause the code for n muliseconds.
 
 Math functions and constants:
 
@@ -194,7 +195,7 @@ let x = {"foo" => "Hello", "bar" => "world"}
 ```
 
 ## Strings
-Strings allow for variable interpolation. Strings only support double-quotes.
+Strings allow for variable interpolation. Strings only support double quotes.
 
 ```ruby
 let name = "John"
@@ -309,3 +310,38 @@ if cmd =~ /echo (.+)/ then
 end
 ```
 Each group in regex has $<numer> variable defined.
+
+## do blocks
+
+normal do block that only encapsulate the variables:
+
+```ruby
+do
+  let x = 10
+end
+# x is undefined here
+```
+
+async block. That executes code asynchronously (which means that the output code will not use await).
+
+```ruby
+async do
+    let text = get "https://terminal.jcubic.pl"
+    if text =~ /<title>(.+)<\/title>/ then
+        echo $1
+    end
+end
+echo "this is it"
+```
+
+animate block, that can be used to pause the terminal to it doesn't accept any input while the animation is running.
+
+```ruby
+animate do
+   echo* "some command", 50   
+   exec* "this is command", 50
+end
+```
+
+
+```
