@@ -65,8 +65,8 @@ end
 * `sprintf()` - format strings like in C,
 * `cols()` - returns a number of columns (characters per line),
 * `rows()` - returns a number of terminal rows,
-* `to_base64` - encodes string to base64,
-* `from_base64` - decodes base64 encoded string. 
+* `to_base64()` - encodes string to base64,
+* `from_base64()` - decodes base64 encoded string. 
 
 Math functions:
 
