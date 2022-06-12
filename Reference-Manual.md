@@ -68,7 +68,7 @@ end
 * `to_base64()` - encodes string to base64,
 * `from_base64()` - decodes base64 encoded string. 
 
-Math functions:
+Math functions and constants:
 
 * `abs`
 * `acos`
