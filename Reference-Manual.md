@@ -20,6 +20,7 @@ echo* "hello, world!", 100
 * `prompt` - change the prompt (prefix that can be changed by using backspace)
 * `input` - enter text into a command like if user type it
 * `sleep` - pause the interpreter with given milliseconds
+* `store` - save and return value from localStorage
 * `clear` - clear the terminal
 * `mask` - mask the input so you can enter for instance a password (it set or return current mask depending if you use argument or not)
 * `import` - imports JavaScript variable into Gaiman namespace (e.g. `import firebase` will import firebase) or UMD module (e.g. `import name from "import i18n from "https://cdn.jsdelivr.net/npm/..."`) or import the module (e.g. `import "https://cdn.jsdelivr.net/npm/..."`).
@@ -56,11 +57,12 @@ end
 * `ord` - return codepoint of a single-character string (need to be one Unicode codepoint),
 * `chr` - return character from codepoint,
 * `range` - like in python return array of numbers,
-* `cookie` - special object with key value pairs of cookies saved by the server, if you set properties of this object they are saved as cookies,
+* `cookie` - special object with key-value pairs of cookies saved by the server, if you set properties of this object they are saved as cookies,
 * `location` - JavaScript location object,
 * `JSON` - JavaScript JSON object with `parse` and `stringify` methods,
 * `console` - JavaScript console object,
-* `shuffle` - randomize an array.
+* `shuffle` - randomize an array,
+* `sprintf` - format strings like in C.
 
 Math functions:
 
