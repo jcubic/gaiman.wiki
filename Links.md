@@ -1,5 +1,6 @@
-### LibHunt
 For SEO purpose.
+
+### LibHunt
 * [gaiman](https://www.libhunt.com/r/gaiman)
 * [gaiman VS CSLY](https://www.libhunt.com/compare-gaiman-vs-csly)
 * [gaiman VS processing](https://www.libhunt.com/compare-gaiman-vs-processing)
@@ -10,3 +11,6 @@ For SEO purpose.
 * [gaiman VS calypso](https://www.libhunt.com/compare-gaiman-vs-calypso)
 * [gaiman VS yasl](https://www.libhunt.com/compare-gaiman-vs-yasl)
 * [gaiman VS delta](https://www.libhunt.com/compare-gaiman-vs-delta-lang--delta)
+
+### other
+* [Gaiman Engine and Programming Language](https://www.joyk.com/dig/detail/1655757725657736)
