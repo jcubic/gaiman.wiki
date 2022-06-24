@@ -1,4 +1,4 @@
-For SEO purpose.
+For SEO purposes.
 
 ### LibHunt
 * [gaiman](https://www.libhunt.com/r/gaiman)
@@ -14,3 +14,4 @@ For SEO purpose.
 
 ### other
 * [Gaiman Engine and Programming Language](https://www.joyk.com/dig/detail/1655757725657736)
+* [Another Programming Language Is Here!](https://preettheman.medium.com/another-programming-language-is-here-fa0d6524b311)
