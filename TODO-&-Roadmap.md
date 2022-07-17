@@ -28,7 +28,7 @@
   - [x] comments with `#`
   - [x] Functions
     - [x] Functions `return` keyword
-    - [ ] `*args` -> rest and spread
+    - [x] `*args` -> rest and spread
     - [x] Lambda
     - [x] Functions return functions
     - [x] Implementation of `map`/`reduce`/`filter` using gaiman
