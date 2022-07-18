@@ -324,7 +324,7 @@ end
 # x is undefined here
 ```
 
-async block. That executes code asynchronously (which means that the output code will not use await).
+async block. That executes code asynchronously (which means that the output JavaScript code will not use **await** that is implicit for every function).
 
 ```ruby
 async do
@@ -343,7 +343,4 @@ animate do
    echo* "some command", 50   
    exec* "this is command", 50
 end
-```
-
-
 ```
