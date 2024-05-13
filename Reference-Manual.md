@@ -321,7 +321,7 @@ normal do block that only encapsulates the variables:
 do
   let x = 10
 end
-# x is undefined here
+# x is undefined hereh
 ```
 
 async block. That executes code asynchronously (which means that the output JavaScript code will not use **await** that is implicit for every function).
@@ -344,3 +344,12 @@ animate do
    exec* "this is command", 50
 end
 ```
+
+## Text color
+With Gaiman you can make the text you echo in a different color. You can use XML like syntax:
+
+```ruby
+echo "<green>hello world</green>"
+```
+
+Each CSS color has it's own XML tag. You can also echo HTML images with `<img src="<URL>" alt="<ALT TEXT>"/>` and links `<a href="<URL">text</a>`.
