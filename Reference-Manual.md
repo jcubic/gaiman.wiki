@@ -336,7 +336,7 @@ end
 echo "this is it"
 ```
 
-animate block, that can be used to pause the terminal to it doesn't accept any input while the animation is running.
+animate block, that can be used to pause the terminal so it doesn't accept any input while the animation is running.
 
 ```ruby
 animate do
