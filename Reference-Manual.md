@@ -20,6 +20,7 @@ echo* "hello, world!", 100
 * `prompt` - change the prompt (prefix that can be changed by using backspace)
 * `input` - enter text into a command like if user type it
 * `sleep` - pause the interpreter with given milliseconds
+* `rpc` - command that return an object which methods send JSON-RPC request to given url 
 * `store` - save and return value from localStorage
 * `clear` - clear the terminal
 * `mask` - mask the input so you can enter for instance a password (it set or return current mask depending if you use argument or not)
