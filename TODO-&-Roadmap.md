@@ -24,6 +24,7 @@
   - [x] loops
     - [x] `for`..`in`
     - [x] `while`
+  - [ ] `try`..`catch`..`end`
   - [x] `do`..`end` blocks
   - [x] comments with `#`
   - [x] Functions
