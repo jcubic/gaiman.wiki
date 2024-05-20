@@ -207,7 +207,7 @@ to
     let $_x = 10
     term.echo($_x + $_x);
 }
-x
+$_x
 ```
 
 All names prefixed with `$_` to solve conflicts
