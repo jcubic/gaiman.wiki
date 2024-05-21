@@ -90,7 +90,7 @@
 
 ```ruby
 @pragma inject
-function sum(...args) {
+function $_sum(...args) {
    return args.reduce((a, b) => a + b);
 }
 @end
