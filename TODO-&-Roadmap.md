@@ -24,7 +24,7 @@
   - [x] loops
     - [x] `for`..`in`
     - [x] `while`
-  - [ ] `try`..`catch`..`end`
+  - [x] `try`..`catch`..`end`
   - [x] `do`..`end` blocks
   - [x] comments with `#`
   - [x] Functions
@@ -41,6 +41,7 @@
     - [x] `mask` - mask the input for secrets
     - [x] `get` - send HTTP GET request
     - [x] `post` - send HTTP POST request
+    - [x] `exit` - to end the program
     - [x] `let` - save expression or command into variable
     - [x] ~~`exists` ... `in` - check if item is in array~~ there is `[].includes`.
     - [x] `parse` - parse string to number, boolean or regex
